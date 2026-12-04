@@ -1,0 +1,354 @@
+{
+  "schemaVersion": 1,
+  "sources": {
+    "operators": "https://prts.wiki/w/干员一览",
+    "profiles": "https://prts.wiki/w/档案信息一览",
+    "appearances": "https://prts.wiki/w/干员剧情一览"
+  },
+  "operators": [
+    {
+      "id": "prts:24",
+      "name": "流星",
+      "rarity": 4,
+      "profession": "狙击",
+      "subProfession": "速射手",
+      "faction": "卡西米尔",
+      "wikiUrl": "https://prts.wiki/w/%E6%B5%81%E6%98%9F",
+      "avatarUrl": "https://media.prts.wiki/1/14/%E5%A4%B4%E5%83%8F_%E6%B5%81%E6%98%9F.png",
+      "profile": {
+        "gender": "女",
+        "combatExperience": "六年",
+        "birthplace": "卡西米尔",
+        "birthday": "5月1日",
+        "race": "库兰塔",
+        "height": "164cm",
+        "infectionStatus": "感染者"
+      }
+    },
+    {
+      "id": "prts:41",
+      "name": "古米",
+      "rarity": 4,
+      "profession": "重装",
+      "subProfession": "守护者",
+      "faction": "乌萨斯学生自治团",
+      "wikiUrl": "https://prts.wiki/w/%E5%8F%A4%E7%B1%B3",
+      "avatarUrl": "https://media.prts.wiki/0/07/%E5%A4%B4%E5%83%8F_%E5%8F%A4%E7%B1%B3.png",
+      "profile": {
+        "gender": "女",
+        "combatExperience": "没有战斗经验",
+        "birthplace": "乌萨斯",
+        "birthday": "10月2日",
+        "race": "乌萨斯",
+        "height": "155cm",
+        "infectionStatus": "非感染者"
+      }
+    },
+    {
+      "id": "prts:46",
+      "name": "凛冬",
+      "rarity": 5,
+      "profession": "先锋",
+      "subProfession": "尖兵",
+      "faction": "乌萨斯学生自治团",
+      "wikiUrl": "https://prts.wiki/w/%E5%87%9B%E5%86%AC",
+      "avatarUrl": "https://media.prts.wiki/c/cd/%E5%A4%B4%E5%83%8F_%E5%87%9B%E5%86%AC.png",
+      "profile": {
+        "gender": "女",
+        "combatExperience": "半年",
+        "birthplace": "乌萨斯",
+        "birthday": "7月29日",
+        "race": "乌萨斯",
+        "height": "162cm",
+        "infectionStatus": "非感染者"
+      }
+    },
+    {
+      "id": "prts:55",
+      "name": "阿米娅",
+      "rarity": 5,
+      "profession": "术师",
+      "subProfession": "中坚术师",
+      "faction": "罗德岛",
+      "wikiUrl": "https://prts.wiki/w/%E9%98%BF%E7%B1%B3%E5%A8%85",
+      "avatarUrl": "https://media.prts.wiki/3/36/%E5%A4%B4%E5%83%8F_%E9%98%BF%E7%B1%B3%E5%A8%85.png",
+      "profile": {
+        "gender": "女",
+        "combatExperience": "三年",
+        "birthplace": "雷姆必拓",
+        "birthday": "12月23日",
+        "race": "卡特斯/奇美拉",
+        "height": "142cm",
+        "infectionStatus": "感染者"
+      }
+    },
+    {
+      "id": "prts:69",
+      "name": "真理",
+      "rarity": 5,
+      "profession": "辅助",
+      "subProfession": "凝滞师",
+      "faction": "乌萨斯学生自治团",
+      "wikiUrl": "https://prts.wiki/w/%E7%9C%9F%E7%90%86",
+      "avatarUrl": "https://media.prts.wiki/e/e6/%E5%A4%B4%E5%83%8F_%E7%9C%9F%E7%90%86.png",
+      "profile": {
+        "gender": "女",
+        "combatExperience": "没有战斗经验",
+        "birthplace": "乌萨斯",
+        "birthday": "9月22日",
+        "race": "乌萨斯",
+        "height": "156cm",
+        "infectionStatus": "非感染者"
+      }
+    },
+    {
+      "id": "prts:85",
+      "name": "月见夜",
+      "rarity": 3,
+      "profession": "近卫",
+      "subProfession": "领主",
+      "faction": "行动预备组A6",
+      "wikiUrl": "https://prts.wiki/w/%E6%9C%88%E8%A7%81%E5%A4%9C",
+      "avatarUrl": "https://media.prts.wiki/b/b7/%E5%A4%B4%E5%83%8F_%E6%9C%88%E8%A7%81%E5%A4%9C.png",
+      "profile": {
+        "gender": "男",
+        "combatExperience": "没有战斗经验",
+        "birthplace": "东国",
+        "birthday": "5月20日",
+        "race": "萨卡兹",
+        "height": "187cm",
+        "infectionStatus": "感染者"
+      }
+    },
+    {
+      "id": "prts:90",
+      "name": "泡普卡",
+      "rarity": 3,
+      "profession": "近卫",
+      "subProfession": "强攻手",
+      "faction": "行动预备组A6",
+      "wikiUrl": "https://prts.wiki/w/%E6%B3%A1%E6%99%AE%E5%8D%A1",
+      "avatarUrl": "https://media.prts.wiki/1/16/%E5%A4%B4%E5%83%8F_%E6%B3%A1%E6%99%AE%E5%8D%A1.png",
+      "profile": {
+        "gender": "女",
+        "combatExperience": "没有战斗经验",
+        "birthplace": "雷姆必拓",
+        "birthday": "7月2日",
+        "race": "卡特斯",
+        "height": "144cm",
+        "infectionStatus": "感染者"
+      }
+    },
+    {
+      "id": "prts:91",
+      "name": "斑点",
+      "rarity": 3,
+      "profession": "重装",
+      "subProfession": "守护者",
+      "faction": "行动预备组A6",
+      "wikiUrl": "https://prts.wiki/w/%E6%96%91%E7%82%B9",
+      "avatarUrl": "https://media.prts.wiki/3/30/%E5%A4%B4%E5%83%8F_%E6%96%91%E7%82%B9.png",
+      "profile": {
+        "gender": "男",
+        "combatExperience": "一年",
+        "birthplace": "萨尔贡",
+        "birthday": "4月30日",
+        "race": "瑞柏巴",
+        "height": "169cm",
+        "infectionStatus": "感染者"
+      }
+    },
+    {
+      "id": "prts:170",
+      "name": "阿米娅(近卫)",
+      "rarity": 5,
+      "profession": "近卫",
+      "subProfession": "术战者",
+      "faction": "罗德岛",
+      "wikiUrl": "https://prts.wiki/w/%E9%98%BF%E7%B1%B3%E5%A8%85(%E8%BF%91%E5%8D%AB)",
+      "avatarUrl": "https://media.prts.wiki/5/5b/%E5%A4%B4%E5%83%8F_%E9%98%BF%E7%B1%B3%E5%A8%85%28%E8%BF%91%E5%8D%AB%29.png",
+      "profile": {
+        "gender": "女",
+        "combatExperience": "三年",
+        "birthplace": "雷姆必拓",
+        "birthday": "12月23日",
+        "race": "卡特斯/奇美拉",
+        "height": "142cm",
+        "infectionStatus": "感染者"
+      }
+    },
+    {
+      "id": "prts:330",
+      "name": "阿米娅(医疗)",
+      "rarity": 5,
+      "profession": "医疗",
+      "subProfession": "咒愈师",
+      "faction": "罗德岛",
+      "wikiUrl": "https://prts.wiki/w/%E9%98%BF%E7%B1%B3%E5%A8%85(%E5%8C%BB%E7%96%97)",
+      "avatarUrl": "https://media.prts.wiki/a/ac/%E5%A4%B4%E5%83%8F_%E9%98%BF%E7%B1%B3%E5%A8%85%28%E5%8C%BB%E7%96%97%29.png",
+      "profile": {
+        "gender": "女",
+        "combatExperience": "四年",
+        "birthplace": "雷姆必拓",
+        "birthday": "12月23日",
+        "race": "卡特斯/奇美拉",
+        "height": "150cm",
+        "infectionStatus": "感染者"
+      }
+    },
+    {
+      "id": "prts:436",
+      "name": "镜匠",
+      "rarity": 5,
+      "profession": "重装",
+      "subProfession": "本源铁卫",
+      "faction": "罗德岛",
+      "wikiUrl": "https://prts.wiki/w/%E9%95%9C%E5%8C%A0",
+      "avatarUrl": "https://media.prts.wiki/7/7d/%E5%A4%B4%E5%83%8F_%E9%95%9C%E5%8C%A0.png",
+      "profile": {
+        "gender": "女",
+        "combatExperience": "没有战斗经验",
+        "birthplace": "卡兹戴尔",
+        "birthday": "8月6日",
+        "race": "萨卡兹",
+        "height": "163cm",
+        "infectionStatus": "感染者"
+      }
+    }
+  ],
+  "relationships": [
+    {
+      "id": "co-occurrence:prts:41:prts:46",
+      "source": "prts:41",
+      "target": "prts:46",
+      "kind": "co-occurrence",
+      "weight": 20
+    },
+    {
+      "id": "co-occurrence:prts:41:prts:55",
+      "source": "prts:41",
+      "target": "prts:55",
+      "kind": "co-occurrence",
+      "weight": 5
+    },
+    {
+      "id": "co-occurrence:prts:41:prts:69",
+      "source": "prts:41",
+      "target": "prts:69",
+      "kind": "co-occurrence",
+      "weight": 19
+    },
+    {
+      "id": "co-occurrence:prts:41:prts:90",
+      "source": "prts:41",
+      "target": "prts:90",
+      "kind": "co-occurrence",
+      "weight": 1
+    },
+    {
+      "id": "co-occurrence:prts:41:prts:91",
+      "source": "prts:41",
+      "target": "prts:91",
+      "kind": "co-occurrence",
+      "weight": 2
+    },
+    {
+      "id": "co-occurrence:prts:46:prts:55",
+      "source": "prts:46",
+      "target": "prts:55",
+      "kind": "co-occurrence",
+      "weight": 5
+    },
+    {
+      "id": "co-occurrence:prts:46:prts:69",
+      "source": "prts:46",
+      "target": "prts:69",
+      "kind": "co-occurrence",
+      "weight": 18
+    },
+    {
+      "id": "co-occurrence:prts:46:prts:85",
+      "source": "prts:46",
+      "target": "prts:85",
+      "kind": "co-occurrence",
+      "weight": 1
+    },
+    {
+      "id": "co-occurrence:prts:46:prts:90",
+      "source": "prts:46",
+      "target": "prts:90",
+      "kind": "co-occurrence",
+      "weight": 1
+    },
+    {
+      "id": "co-occurrence:prts:46:prts:91",
+      "source": "prts:46",
+      "target": "prts:91",
+      "kind": "co-occurrence",
+      "weight": 2
+    },
+    {
+      "id": "co-occurrence:prts:55:prts:69",
+      "source": "prts:55",
+      "target": "prts:69",
+      "kind": "co-occurrence",
+      "weight": 3
+    },
+    {
+      "id": "co-occurrence:prts:55:prts:85",
+      "source": "prts:55",
+      "target": "prts:85",
+      "kind": "co-occurrence",
+      "weight": 1
+    },
+    {
+      "id": "co-occurrence:prts:55:prts:90",
+      "source": "prts:55",
+      "target": "prts:90",
+      "kind": "co-occurrence",
+      "weight": 4
+    },
+    {
+      "id": "co-occurrence:prts:55:prts:91",
+      "source": "prts:55",
+      "target": "prts:91",
+      "kind": "co-occurrence",
+      "weight": 1
+    },
+    {
+      "id": "co-occurrence:prts:69:prts:90",
+      "source": "prts:69",
+      "target": "prts:90",
+      "kind": "co-occurrence",
+      "weight": 1
+    },
+    {
+      "id": "co-occurrence:prts:69:prts:91",
+      "source": "prts:69",
+      "target": "prts:91",
+      "kind": "co-occurrence",
+      "weight": 2
+    },
+    {
+      "id": "co-occurrence:prts:85:prts:90",
+      "source": "prts:85",
+      "target": "prts:90",
+      "kind": "co-occurrence",
+      "weight": 5
+    },
+    {
+      "id": "co-occurrence:prts:85:prts:91",
+      "source": "prts:85",
+      "target": "prts:91",
+      "kind": "co-occurrence",
+      "weight": 7
+    },
+    {
+      "id": "co-occurrence:prts:90:prts:91",
+      "source": "prts:90",
+      "target": "prts:91",
+      "kind": "co-occurrence",
+      "weight": 6
+    }
+  ]
+}
