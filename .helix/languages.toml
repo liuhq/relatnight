@@ -1,0 +1,7 @@
+[language-server.typescript-language-server]
+# Use the workspace TypeScript version for the Next.js language service plugin.
+config.tsserver.path = "node_modules/typescript/lib"
+
+[language-server.tailwindcss-ls]
+# Skip the inherited Tailwind CSS language server in this project.
+required-root-patterns = ["tailwind.config.*"]
