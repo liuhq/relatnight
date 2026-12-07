@@ -1,5 +1,5 @@
 interface CameraData {
-  offset: Position
+  offset: Vec2
   zoom: number
 }
 

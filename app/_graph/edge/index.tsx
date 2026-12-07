@@ -3,8 +3,8 @@ import tokens from "~/app/_themes/tokens"
 import styles from "./edge.css"
 
 type GraphEdgeProps = {
-  source: Position
-  target: Position
+  source: Vec2
+  target: Vec2
 }
 
 const nodeCenter = tokens.graph.node.size / 2

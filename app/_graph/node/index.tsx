@@ -4,8 +4,8 @@ import { useCamera } from "../viewport/camera-context"
 import styles from "./node.css"
 
 type GraphNodeProps = {
-  position: Position
-  onPositionChange: React.Dispatch<React.SetStateAction<Position>>
+  position: Vec2
+  onPositionChange: React.Dispatch<React.SetStateAction<Vec2>>
 }
 
 export default function GraphNode({ position, onPositionChange }: GraphNodeProps) {

@@ -1,4 +1,4 @@
-interface Position {
+interface Vec2 {
   x: number
   y: number
 }
@@ -6,7 +6,7 @@ interface Position {
 interface GraphNode {
   id: string
   characterId: string
-  position: Position
+  position: Vec2
 }
 
 interface GraphEdge {

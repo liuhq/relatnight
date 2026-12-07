@@ -1,8 +1,8 @@
 import { useRef } from "react"
 
-type Pointer = { pointerId: number } & Position
+type Pointer = { pointerId: number } & Vec2
 type DragEvent = React.PointerEvent<HTMLDivElement>
-type Delta = Position
+type Delta = Vec2
 
 const getDelta = (evt: DragEvent, prev: Pointer): Delta => ({
   x: evt.clientX - prev.x,

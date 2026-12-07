@@ -9,8 +9,8 @@ import GraphViewport from "./viewport"
 type GraphViewProps = {}
 
 export default function GraphView({ ...props }: GraphViewProps) {
-  const [nodeAPosition, setNodeAPosition] = useState<Position>({ x: 0, y: 0 })
-  const [nodeBPosition, setNodeBPosition] = useState<Position>({ x: 200, y: 0 })
+  const [nodeAPosition, setNodeAPosition] = useState<Vec2>({ x: 0, y: 0 })
+  const [nodeBPosition, setNodeBPosition] = useState<Vec2>({ x: 200, y: 0 })
 
   return (
     <GraphViewport>
