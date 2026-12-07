@@ -1,19 +1,17 @@
-import { useContext } from "react"
-
-import { CameraContext } from "./camera-context"
+import { useCamera } from "./camera-context"
 
 import styles from "./viewport.css"
 
 interface GraphWorldProps extends React.ComponentProps<"div"> {}
 
 export default function GraphWorld({ children }: GraphWorldProps) {
-  const camera = useContext(CameraContext)
+  const camera = useCamera()
 
   return (
     <div
       className={styles.world}
       style={{
-        transform: `translate(${camera.offset.x}px, ${camera.offset.y}px) scale(${camera.zoom * 0.1})`,
+        transform: `translate(${camera.offsetX}px, ${camera.offsetY}px) scale(${camera.scale})`,
       }}
     >
       {children}
